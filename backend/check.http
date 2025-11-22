@@ -1,0 +1,11 @@
+### EDIT USER DETAILS - Update name, email, and/or password
+PUT http://localhost:4000/api/user-details
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTIwMjhhZjBjN2I1MDhhZTBmYTE5ZWQiLCJpYXQiOjE3NjM3NDQ5MzYsImV4cCI6MTc2Mzc0ODUzNn0.d3S6uh6bB_1fquWSoO3cXxi12YVhWSgjkiOIveNT6Uc
+
+{
+  "name": "Kusum Khot",
+  "email": "kusum@gmail.com",
+  "password": "NewPassword123",
+  "confirmPassword": "NewPassword123"
+}
